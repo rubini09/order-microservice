@@ -4,7 +4,7 @@ This pipeline builds a Docker image with **Docker-in-Docker (DinD)** and **pushe
 
 ---
 
-## Pipeline file
+ ## Pipeline file
 
 The pipeline lives in `.gitlab-ci.yml` and contains a single job: `build-and-push`.
 
